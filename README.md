@@ -69,9 +69,13 @@
 
 **🌟 Open Source Contributions**
 
-[![Rocket.Chat](https://img.shields.io/badge/Rocket.Chat-Open_Source-060918?style=flat-square&logo=rocketchat&logoColor=f5455c&labelColor=0d1a35&color=f5455c)](https://github.com/RocketChat/Rocket.Chat/pulls/14-himanshu)
+[![JupyterLab](https://img.shields.io/badge/JupyterLab-9_Merged_PRs-060918?style=flat-square&logo=jupyter&logoColor=f37626&labelColor=1a0f05&color=f37626)](https://github.com/jupyterlab/jupyterlab/pulls?q=is%3Apr+author%3A14-himanshu+is%3Amerged)
+&nbsp;
+[![OWASP Nest](https://img.shields.io/badge/OWASP_Nest-2_Merged_PRs-060918?style=flat-square&logo=owasp&logoColor=00d4ff&labelColor=0d1a35&color=00d4ff)](https://github.com/OWASP/Nest/pulls?q=is%3Apr+author%3A14-himanshu+is%3Amerged)
+&nbsp;
+[![Rocket.Chat](https://img.shields.io/badge/Rocket.Chat-Open_Source-060918?style=flat-square&logo=rocketchat&logoColor=f5455c&labelColor=0d1a35&color=f5455c)](https://github.com/RocketChat/server-snap/pull/85)
 <br/>
-<sub>Fixed a critical SSRF vulnerability & resolved React hook violations in the core engine.</sub>
+<sub>Bug fixes across JupyterLab (debugger, completer, windowed-list, notebook, codemirror, jupyter-chat #608), OWASP Nest, Rocket.Chat/server-snap, and FindMyGSoC.</sub>
 
 </div>
 
@@ -81,15 +85,19 @@
 
 **Projects**
 
-[![Slate](https://img.shields.io/badge/Slate-Real--Time+Collaboration-060918?style=flat-square&logo=socketdotio&logoColor=00d4ff&labelColor=0d1a35&color=00d4ff)](https://github.com/14-himanshu/slate)
+[![MeetingIQ](https://img.shields.io/badge/MeetingIQ-AI+Meeting+Intelligence-060918?style=flat-square&logo=fastapi&logoColor=00d4ff&labelColor=0d1a35&color=00d4ff)](https://github.com/14-himanshu/meetingiq)
 &nbsp;
+[![Nexus Research](https://img.shields.io/badge/Nexus_Research-Multi--Agent+AI-060918?style=flat-square&logo=openai&logoColor=bf5fff&labelColor=1a0533&color=bf5fff)](https://github.com/14-himanshu/nexus-research)
+&nbsp;
+[![Slate](https://img.shields.io/badge/Slate-Real--Time+Collaboration-060918?style=flat-square&logo=socketdotio&logoColor=00d4ff&labelColor=0d1a35&color=00d4ff)](https://github.com/14-himanshu/slate)
+
+<br/>
+<br/>
+
 [![Second Brain](https://img.shields.io/badge/Second_Brain-AI+Knowledge+Platform-060918?style=flat-square&logo=openai&logoColor=bf5fff&labelColor=1a0533&color=bf5fff)](https://github.com/14-himanshu/secondbrain-monorepo)
 &nbsp;
 [![Vitality AI](https://img.shields.io/badge/Vitality_AI-Health+%26+Fitness-060918?style=flat-square&logo=react&logoColor=39ff14&labelColor=0a1a0a&color=39ff14)](https://github.com/14-himanshu/vitality-ai)
-
-<br/>
-<br/>
-
+&nbsp;
 [![Webhook Orchestrator](https://img.shields.io/badge/Webhook_Orchestrator-Event--Driven+API-060918?style=flat-square&logo=nodedotjs&logoColor=00d4ff&labelColor=0d1a35&color=00d4ff)](https://github.com/14-himanshu/webhook-orchestrator)
 
 </div>
